@@ -12,7 +12,7 @@ from articles import ARTICLES
 from extra import LANDINGS, MIN_PROJECT, MAGNET, MAGNET_COPY_URL, PRICE_HOOK
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://baashmaarketer-spec.github.io"
+SITE = "https://ziadrian98-ship-it.github.io"
 BASE = "/vowera.antiagency/"
 GA_ID = "G-B8SKQ9HHPZ"
 FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycby2pYU5eUE9GUWlG8RsRsu1LBhZG11otayMshIwJZUVw8hFNqav8k7fL9AZ1F1ajgWc/exec"          # Google Apps Script web-app URL (tools/lead-capture.gs). Empty = WhatsApp/email fallback.
